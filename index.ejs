@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArchCommerce - Shop Smarter</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>ArchCommerce</h1>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/cart">Cart</a>
+        <a href="/admin">Admin</a>
+      </nav>
+    </header>
+
+    <section class="products">
+      <% products.forEach(product => { %>
+        <div class="product-card">
+          <img src="<%= product.image %>" alt="product" />
+          <h3><%= product.name %></h3>
+          <p>₦<%= product.price %></p>
+          <a href="/cart" class="btn">Add to Cart</a>
+        </div>
+      <% }) %>
+    </section>
+
+    <footer>
+      <p>© 2025 ArchCommerce | Built by Isaac Arch</p>
+    </footer>
+  </body>
+</html>
